@@ -1,0 +1,16 @@
+{
+  "sampling_hz": 100,
+  "window_seconds": 10.0,
+  "step_seconds": 5.0,
+  "train_fraction": 0.64,
+  "validation_fraction": 0.16,
+  "test_fraction": 0.20,
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 32,
+  "materials": ["steel", "Cu", "Al", "plastic"],
+  "models": ["rf", "svm", "1d_resnet", "2d_resnet"],
+  "centering": "subtract each source recording's training-time mean only",
+  "window_grid": "global recording-relative grid; exclude windows crossing raw-time boundaries",
+  "model_selection": "RF/SVM original parameter grids on validation; deep models fixed final epoch; no development-set refit"
+}

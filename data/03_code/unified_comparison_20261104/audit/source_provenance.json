@@ -1,0 +1,35 @@
+[
+  {
+    "source": "task1_random_forest.py",
+    "sha256": "ea38665a035adabe6e094972c706a7ee4d3f5b9bb009ccee9d741d1751140e46",
+    "exact_functions": [
+      "extract_time_domain_features"
+    ]
+  },
+  {
+    "source": "task2_svm.py",
+    "sha256": "f5e3e858ec30f41c1a208255223ada21a3414d384fdc8c6e5a01333bd45f35e6",
+    "exact_functions": []
+  },
+  {
+    "source": "task3_1dcnn.py",
+    "sha256": "68297ddfba7c6cf66915c2e4b783cf442c99ca1c76f1268611e17b6eb7eeebfc",
+    "exact_functions": [
+      "format_1d_input",
+      "build_1d_resnet"
+    ]
+  },
+  {
+    "source": "task3_resnet.py",
+    "sha256": "6764bfc873cbe85901a5d442e973ed9731da335f3beb77d3728e7047ba09e457",
+    "exact_functions": [
+      "extract_mel_spectrograms",
+      "build_mini_resnet"
+    ]
+  },
+  {
+    "source": "hyperparameter_search/common/tuning_utils.py",
+    "sha256": "4e12562307dc8afe0ff00a675976c5d394e739f95fac24fce299f5587660a43e",
+    "exact_functions": []
+  }
+]
